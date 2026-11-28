@@ -1,0 +1,10 @@
+[
+  {"id":"demo-01","title":"Туманное озеро","imageUrl":"/images/lake.png","category":"Природа","isFavorite":false,"createdAt":"2026-10-01T09:00:00Z"},
+  {"id":"demo-02","title":"Город на закате","imageUrl":"/images/city.png","category":"Город","isFavorite":true,"createdAt":"2026-10-02T09:00:00Z"},
+  {"id":"demo-03","title":"Лесная тропа","imageUrl":"/images/forest.png","category":"Природа","isFavorite":false,"createdAt":"2026-10-03T09:00:00Z"},
+  {"id":"demo-04","title":"Белый фасад","imageUrl":"/images/facade.png","category":"Архитектура","isFavorite":false,"createdAt":"2026-10-04T09:00:00Z"},
+  {"id":"demo-05","title":"Морской берег","imageUrl":"/images/coast.png","category":"Природа","isFavorite":true,"createdAt":"2026-10-05T09:00:00Z"},
+  {"id":"demo-06","title":"Улица после дождя","imageUrl":"/images/street.png","category":"Город","isFavorite":false,"createdAt":"2026-10-06T09:00:00Z"},
+  {"id":"demo-07","title":"Кирпичная арка","imageUrl":"/images/arch.png","category":"Архитектура","isFavorite":false,"createdAt":"2026-10-07T09:00:00Z"},
+  {"id":"demo-08","title":"Садовый свет","imageUrl":"/images/garden.png","category":"Другое","isFavorite":false,"createdAt":"2026-10-08T09:00:00Z"}
+]
